@@ -8,6 +8,7 @@ import { deployCommand } from './commands/deploy.js';
 import { callCommand } from './commands/call.js';
 import { stateCommand } from './commands/state.js';
 import { walletCommand } from './commands/wallet.js';
+import { scriptCommand } from './commands/script.js';
 import * as log from './log.js';
 
 const program = new Command();
@@ -128,5 +129,40 @@ addGlobalOptions(
 ).action(async (opts: Record<string, unknown>) => {
   await withConfig(opts, walletCommand);
 });
+
+// --- script ---
+program
+  .command('script')
+  .description(
+    'Generate a TypeScript interaction script from a compiled contract',
+  )
+  .argument('<contractDir>', 'Path to compiled contract directory')
+  .option('--address <addr>', 'Deployed contract address')
+  .option('-o, --output <path>', 'Output file path')
+  .option('--network <name>', 'Network name to bake into script')
+  .option(
+    '--docker-node <name>',
+    'Docker node container to bake into script',
+  )
+  .action(
+    async (
+      contractDir: string,
+      opts: Record<string, unknown>,
+    ) => {
+      try {
+        await scriptCommand(contractDir, {
+          address: opts['address'] as string | undefined,
+          output: opts['output'] as string | undefined,
+          network: opts['network'] as string | undefined,
+          dockerNode: opts['dockerNode'] as string | undefined,
+        });
+      } catch (err) {
+        log.error(
+          err instanceof Error ? err.message : String(err),
+        );
+        process.exitCode = 1;
+      }
+    },
+  );
 
 program.parse();
