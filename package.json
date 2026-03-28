@@ -1,0 +1,37 @@
+{
+  "name": "midkit",
+  "version": "0.1.0",
+  "description": "Developer CLI for deploying and interacting with smart contracts on the Midnight network.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": {
+    "midkit": "./dist/cli.js"
+  },
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/cli.js",
+    "lint": "oxlint src/",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "chalk": "5.4.1",
+    "commander": "13.1.0"
+  },
+  "devDependencies": {
+    "@tsconfig/node22": "22.0.1",
+    "@types/node": "22.15.17",
+    "typescript": "5.8.3",
+    "vitest": "3.2.1"
+  }
+}
