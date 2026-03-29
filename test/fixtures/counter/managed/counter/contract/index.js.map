@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "file": "index.js",
+  "sourceRoot": "../../../../../",
+  "sources": ["test/contract/counter.compact"],
+  "names": [],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;EAQA;;;;;;;;;;;;;;;;;;;MAOA,AAAA,SAGC;;;;;;;;;;;;;;;;;;;;;;OAAA;MAED,AAAA,SAGC;;;;;cAHwB,QAAgB;;;;;;;;;;;;;;;;;;yCAAhB,QAAgB;;;;;;;sEAAhB,QAAgB;;;OAGxC;MAED,AAAA,KAGC;;;;;;;;;;;;;;;;;;;;;;OAAA;;;;;;;GAfA;EALD;;;;;UACI,mBAA2B;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;IAP/B;;;;;;;;;yEAA6B;IAS3B;;;;;;;;;;6FAAyB,mBAAiB;;;;wEAArC;yDACa,mBAAiB;;;;;;;GACpC;EATD,AAAA,oBAAgD,4BAAtB,QAAgB;;0DAA1C,iBAAgD;4EAAtB,QAAgB;;;;;;;;;;;;;;GAAM;EAChD,AAAA,gBAA4B;;0DAA5B,aAA4B;;;;;;;;;;;;;;GAAA;EAC5B,AAAA,oBAAgD,4BAAtB,QAAgB;;0DAA1C,iBAAgD;4EAAtB,QAAgB;;;;;;;;;;;;;;GAAM;EAShD,AAAA,YAGC;UAFC,KAAK;IAAL;;;;;;;;;;6FAAA,KAAK;;;;wEAAA;;;GAEN;EAED,AAAA,YAGC,4BAHwB,QAAgB;IACvC;;;;;;;;;;6FAAyB,QAAM;;;;wEAA1B;yDACa,QAAM;;GACzB;EAED,AAAA,QAGC;IAFC;;;;;;;;;yEAAK;;;GAEN;;;;;;;;;;;;;;;;IA1BD;qCAAA;;;;;;;;;;;0GAA6B;KAAA;;;;;;;;;;;;;;"
+}
